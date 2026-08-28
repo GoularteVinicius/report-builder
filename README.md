@@ -8,6 +8,8 @@ Requires Python 3.8+ and:
 - xlsxwriter
 - openpyxl
 
+This project was started on a report from [BacterialGenomeComparision](https://github.com/GoularteVinicius/BacterialGenomeComparison/blob/main/code/ReportTables2.py) project, and now I'm formalizing it in a more usable version of it.
+
 ## Install
 
 From this repo (editable):
